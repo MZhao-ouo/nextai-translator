@@ -77,8 +77,7 @@
     "Using clipboard": "ใช้คลิปบอร์ด",
     "Allow using the clipboard to get the selected text when the selected text is not available": "อนุญาตให้ใช้คลิปบอร์ดเพื่อรับข้อความที่เลือกเมื่อข้อความที่เลือกไม่สามารถใช้ได้",
     "Please login to ChatGPT Web": "กรุณาเข้าสู่ระบบ ChatGPT Web",
-    "It is highly recommended to disable this feature and use the Clip Extension": "แนะนำให้ปิดใช้งานคุณสมบัตินี้และใช้ Clip Extension",
-    "Clip Extension": "ส่วนขยายคลิป",
+    "It is highly recommended to disable this feature and use the Clip Extension": "แนะนำให้ปิดใช้งานคุณสมบัตินี้และใช้ <clipLink>ส่วนขยายคลิป</clipLink>",
     "built-in": "ภายใน",
     "Default Action": "การดำเนินการเริ่มต้น",
     "Created at": "สร้างเมื่อ",
@@ -231,5 +230,15 @@
     "{{voice}} is ready": "{{voice}} พร้อมใช้งานแล้ว",
     "Failed to download {{voice}}": "ดาวน์โหลด {{voice}} ไม่สำเร็จ",
     "Back": "ย้อนกลับ",
-    "Forward": "ไปข้างหน้า"
+    "Forward": "ไปข้างหน้า",
+    "Sync": "ซิงค์",
+    "Appearance": "รูปลักษณ์",
+    "Translation provider": "บริการแปล",
+    "Translation preferences": "การตั้งค่าการแปล",
+    "Desktop behavior": "การทำงานบนเดสก์ท็อป",
+    "Enable Thinking": "เปิดใช้การคิด",
+    "Disable thinking for faster translations. Reasoning models think by default, which significantly slows down simple tasks.": "ปิดการคิดเพื่อให้แปลได้เร็วขึ้น โมเดลให้เหตุผลใช้การคิดตามค่าเริ่มต้น จึงทำให้งานง่าย ๆ ช้าลงอย่างมาก",
+    "Local TTS": "เสียงในเครื่อง",
+    "System Default": "ค่าเริ่มต้นของระบบ",
+    "Sync now": "ซิงค์ตอนนี้"
 }

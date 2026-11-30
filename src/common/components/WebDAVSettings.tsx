@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { Button } from 'baseui-sd/button'
-import { FormControl } from 'baseui-sd/form-control'
+import { SettingsGroup, SettingsRow } from './SettingsRow'
+import settingsRowStyles from './SettingsRow.module.css'
 import { Input } from 'baseui-sd/input'
 import { useTranslation } from 'react-i18next'
 import { getBrowser, isTauri } from '../utils'
@@ -161,59 +162,67 @@ export function WebDAVSettings({ disabled, applySettings }: Props) {
     const conflict = message instanceof SyncConflict ? message : undefined
     return (
         <section aria-label={t('WebDAV Sync')}>
-            <FormControl label={t('WebDAV URL')}>
-                <Input
-                    id='webdav-url'
-                    type='url'
-                    value={connection.url}
-                    placeholder='https://dav.jianguoyun.com/dav/'
-                    onChange={(event) => edit('url', event.currentTarget.value)}
-                    disabled={loading}
-                />
-            </FormControl>
-            <FormControl label={t('Username')}>
-                <Input
-                    id='webdav-username'
-                    value={connection.username}
-                    onChange={(event) => edit('username', event.currentTarget.value)}
-                    disabled={loading}
-                />
-            </FormControl>
-            <FormControl label={t('Password')}>
-                <Input
-                    id='webdav-password'
-                    type='password'
-                    value={connection.password}
-                    onChange={(event) => edit('password', event.currentTarget.value)}
-                    disabled={loading}
-                />
-            </FormControl>
-            <FormControl
-                label={t('Encryption passphrase')}
-                caption={t(
-                    'Use the same passphrase of at least {{length}} characters on each device to protect API keys and settings.',
-                    {
-                        length: MIN_PASSPHRASE_LENGTH,
-                    }
-                )}
-            >
-                <Input
-                    id='webdav-passphrase'
-                    type='password'
-                    value={connection.passphrase}
-                    onChange={(event) => edit('passphrase', event.currentTarget.value)}
-                    disabled={loading}
-                />
-            </FormControl>
-            <Button
-                type='button'
-                size='compact'
-                isLoading={loading}
-                disabled={disabled || (!desktop && !permissions)}
-                onClick={() => void sync()}
-            >
-                {t('Sync now')}
-            </Button>
+            <SettingsGroup>
+                <SettingsRow label={t('WebDAV URL')}>
+                    <Input
+                        id='webdav-url'
+                        size='compact'
+                        type='url'
+                        value={connection.url}
+                        placeholder='https://dav.jianguoyun.com/dav/'
+                        onChange={(event) => edit('url', event.currentTarget.value)}
+                        disabled={loading}
+                    />
+                </SettingsRow>
+                <SettingsRow label={t('Username')}>
+                    <Input
+                        id='webdav-username'
+                        size='compact'
+                        value={connection.username}
+                        onChange={(event) => edit('username', event.currentTarget.value)}
+                        disabled={loading}
+                    />
+                </SettingsRow>
+                <SettingsRow label={t('Password')}>
+                    <Input
+                        id='webdav-password'
+                        size='compact'
+                        type='password'
+                        value={connection.password}
+                        onChange={(event) => edit('password', event.currentTarget.value)}
+                        disabled={loading}
+                    />
+                </SettingsRow>
+                <SettingsRow
+                    label={t('Encryption passphrase')}
+                    caption={t(
+                        'Use the same passphrase of at least {{length}} characters on each device to protect API keys and settings.',
+                        {
+                            length: MIN_PASSPHRASE_LENGTH,
+                        }
+                    )}
+                >
+                    <Input
+                        id='webdav-passphrase'
+                        size='compact'
+                        type='password'
+                        value={connection.passphrase}
+                        onChange={(event) => edit('passphrase', event.currentTarget.value)}
+                        disabled={loading}
+                    />
+                </SettingsRow>
+            </SettingsGroup>
+            <div className={settingsRowStyles.actions} style={{ display: 'flex', justifyContent: 'flex-end' }}>
+                <Button
+                    type='button'
+                    size='compact'
+                    isLoading={loading}
+                    disabled={disabled || (!desktop && !permissions)}
+                    onClick={() => void sync()}
+                >
+                    {t('Sync now')}
+                </Button>
+            </div>
             {disabled && <p>{t('Save your settings before syncing.')}</p>}
             <p role='status'>
                 {message === 'synced'
@@ -236,7 +245,10 @@ export function WebDAVSettings({ disabled, applySettings }: Props) {
                             </li>
                         ))}
                     </ul>
-                    <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}>
+                    <div
+                        className={settingsRowStyles.actions}
+                        style={{ display: 'flex', gap: '8px', flexWrap: 'wrap' }}
+                    >
                         <Button
                             type='button'
                             size='compact'

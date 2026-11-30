@@ -85,8 +85,7 @@
     "Using clipboard": "Using clipboard",
     "Allow using the clipboard to get the selected text when the selected text is not available": "Allow using the clipboard to get the selected text when the selected text is not available",
     "Please login to ChatGPT Web": "Please login to ChatGPT Web",
-    "It is highly recommended to disable this feature and use the Clip Extension": "It is highly recommended to disable this feature and use the Clip Extension",
-    "Clip Extension": "Clip Extension",
+    "It is highly recommended to disable this feature and use the Clip Extension": "It is highly recommended to disable this feature and use the <clipLink>Clip Extension</clipLink>",
     "built-in": "built-in",
     "Default Action": "Default Action",
     "Created at": "Created at",
@@ -254,5 +253,15 @@
     "{{voice}} is ready": "{{voice}} is ready",
     "Failed to download {{voice}}": "Failed to download {{voice}}",
     "Back": "Back",
-    "Forward": "Forward"
+    "Forward": "Forward",
+    "Sync": "Sync",
+    "Appearance": "Appearance",
+    "Translation provider": "Translation provider",
+    "Translation preferences": "Translation preferences",
+    "Desktop behavior": "Desktop behavior",
+    "Enable Thinking": "Enable Thinking",
+    "Disable thinking for faster translations. Reasoning models think by default, which significantly slows down simple tasks.": "Disable thinking for faster translations. Reasoning models think by default, which significantly slows down simple tasks.",
+    "Local TTS": "Local TTS",
+    "System Default": "System Default",
+    "Sync now": "Sync now"
 }

@@ -78,8 +78,7 @@
     "Using clipboard": "クリップボードを使用",
     "Allow using the clipboard to get the selected text when the selected text is not available": "選択されたテキストが利用できない場合、クリップボードを使用して選択されたテキストを取得することを許可する",
     "Please login to ChatGPT Web": "ChatGPT Webにログインしてください",
-    "It is highly recommended to disable this feature and use the Clip Extension": "この機能を無効にしてClip拡張機能を使用することを強くお勧めします",
-    "Clip Extension": "Clip拡張機能",
+    "It is highly recommended to disable this feature and use the Clip Extension": "この機能を無効にして<clipLink>Clip拡張機能</clipLink>を使用することを強くお勧めします",
     "built-in": "組み込み",
     "Default Action": "デフォルトアクション",
     "Created at": "作成日",
@@ -232,5 +231,15 @@
     "{{voice}} is ready": "{{voice}}の準備ができました",
     "Failed to download {{voice}}": "{{voice}}のダウンロードに失敗しました",
     "Back": "戻る",
-    "Forward": "進む"
+    "Forward": "進む",
+    "Sync": "同期",
+    "Appearance": "外観",
+    "Translation provider": "翻訳サービス",
+    "Translation preferences": "翻訳の設定",
+    "Desktop behavior": "デスクトップの動作",
+    "Enable Thinking": "思考を有効にする",
+    "Disable thinking for faster translations. Reasoning models think by default, which significantly slows down simple tasks.": "思考を無効にすると翻訳が速くなります。推論モデルはデフォルトで思考を行うため、単純なタスクでも処理が大幅に遅くなります。",
+    "Local TTS": "ローカル音声",
+    "System Default": "システムの既定",
+    "Sync now": "今すぐ同期"
 }

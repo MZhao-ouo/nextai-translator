@@ -78,8 +78,7 @@
     "Using clipboard": "Panoyu kullan",
     "Allow using the clipboard to get the selected text when the selected text is not available": "Seçili metin mevcut olmadığında seçili metni almak için panoyu kullanmaya izin ver",
     "Please login to ChatGPT Web": "Lütfen ChatGPT Web'e giriş yapın",
-    "It is highly recommended to disable this feature and use the Clip Extension": "Bu özelliği devre dışı bırakmanız ve Clip Uzantısını kullanmanız şiddetle tavsiye edilir",
-    "Clip Extension": "Clip Uzantısı",
+    "It is highly recommended to disable this feature and use the Clip Extension": "Bu özelliği devre dışı bırakmanız ve <clipLink>Clip Uzantısı</clipLink>nı kullanmanız şiddetle tavsiye edilir",
     "built-in": "yerleşik",
     "Default Action": "Varsayılan Eylem",
     "Created at": "Oluşturulma zamanı",
@@ -232,5 +231,15 @@
     "{{voice}} is ready": "{{voice}} hazır",
     "Failed to download {{voice}}": "{{voice}} indirilemedi",
     "Back": "Geri",
-    "Forward": "İleri"
+    "Forward": "İleri",
+    "Sync": "Eşitleme",
+    "Appearance": "Görünüm",
+    "Translation provider": "Çeviri sağlayıcısı",
+    "Translation preferences": "Çeviri tercihleri",
+    "Desktop behavior": "Masaüstü davranışı",
+    "Enable Thinking": "Düşünmeyi etkinleştir",
+    "Disable thinking for faster translations. Reasoning models think by default, which significantly slows down simple tasks.": "Daha hızlı çeviri için düşünmeyi kapatın. Akıl yürütme modelleri varsayılan olarak düşünür ve bu da basit görevleri belirgin biçimde yavaşlatır.",
+    "Local TTS": "Yerel ses",
+    "System Default": "Sistem varsayılanı",
+    "Sync now": "Şimdi eşitle"
 }
